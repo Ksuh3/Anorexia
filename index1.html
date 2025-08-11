@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Дополнительные вопросы — Нервная анорексия</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main>
+    <h1>Дополнительные вопросы — Нервная анорексия</h1>
+
+    <form id="next-form">
+      <label>3. Какой у Вас был вес и рост на момент самого сильного снижения массы тела?</label><br><br>
+
+      <label>Последние несколько месяцев:</label><br>
+      <label for="weight-recent">Вес (кг):</label>
+      <input type="number" id="weight-recent" name="weight-recent" min="0" step="0.1" required autocomplete="off"><br>
+
+      <label for="height-recent">Рост (см):</label>
+      <input type="number" id="height-recent" name="height-recent" min="0" required autocomplete="off"><br><br>
+
+      <label>В прошлом:</label><br>
+      <label for="weight-past">Вес (кг):</label>
+      <input type="number" id="weight-past" name="weight-past" min="0" step="0.1" autocomplete="off"><br>
+
+      <label for="height-past">Рост (см):</label>
+      <input type="number" id="height-past" name="height-past" min="0" autocomplete="off"><br>
+
+      <label for="age-past">Возраст (лет):</label>
+      <input type="number" id="age-past" name="age-past" min="0" autocomplete="off"><br><br>
+
+      <label>4. Какой у вас был изначальный вес, прежде чем вы начали снижать массу тела до максимально низких значений? <br>
+         Поставьте прочерк, если в указанный период ничего не происходило.</label><br><br>
+
+      <label for="initial-weight-recent">Последние несколько месяцев (кг):</label><br>
+      <input type="text" id="initial-weight-recent" name="initial-weight-recent" pattern="[\d.,-]+" title="Введите число или '-' для прочерка" autocomplete="off"><br><br>
+
+      <label for="initial-weight-past">В прошлом (кг):</label><br>
+      <input type="text" id="initial-weight-past" name="initial-weight-past" pattern="[\d.,-]+" title="Введите число или '-' для прочерка" autocomplete="off"><br><br>
+
+      <label>5. На протяжении какого периода вы сбрасывали вес до максимально низких значений? <br>
+              Поставьте прочерк, если в указанный период ничего не происходило.</label><br><br>
+
+      <label for="period-months-recent">Последние несколько месяцев (мес):</label><br>
+      <input type="text" id="period-months-recent" name="period-months-recent" pattern="[\d.,-]+" title="Введите число или '-' для прочерка" autocomplete="off"><br><br>
+
+      <label for="period-months-past">В прошлом (мес):</label><br>
+      <input type="text" id="period-months-past" name="period-months-past" pattern="[\d.,-]+" title="Введите число или '-' для прочерка" autocomplete="off"><br><br>
+
+      <button type="submit">Отправить</button>
+    </form>
+
+  </main>
+  <script src="next.js"></script>
+</body>
+</html>

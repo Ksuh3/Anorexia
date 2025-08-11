@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<HTML>
+    <HEAD>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Nervous Anorexia</title>
+        <!--<link rel="stylesheet" href="style.css"> -->
+
+    </HEAD>
+    <BODY>
+        <header>
+             <h1>Please answer the questions</h1>
+        </header>
+          <main>
+            <h1>НЕРВНАЯ АНОРЕКСИЯ ПО МКБ-11</h1>
+
+            <form id="anorexia-form">
+                <p>Отметьте ✔ необходимые варианты Да / Нет</p>
+
+                <label for="q1-yes">1. Старались ли Вы когда-либо намеренно ограничить потребляемую пищу, что приводило к значительному снижению массы тела? *</label><br>
+                <input type="radio" id="q1-yes" name="q1" value="yes" required>
+                <label for="q1-yes">Да</label>
+                <input type="radio" id="q1-no" name="q1" value="no">
+                <label for="q1-no">Нет</label>
+                <br><br>
+
+                <label for="q2-yes">2. За последние несколько месяцев старались ли Вы намеренно ограничить потребляемую пищу? *</label><br>
+                <input type="radio" id="q2-yes" name="q2" value="yes" required>
+                <label for="q2-yes">Да</label>
+                <input type="radio" id="q2-no" name="q2" value="no">
+                <label for="q2-no">Нет</label>
+                <br><br>
+
+                <button type="submit">Отправить</button>
+              </form>
+
+              <p id="result" class="hidden"></p>
+          </main>
+
+            <script src="script.js"></script>
+        <!-- <script src="default.js"></script>-->
+    </BODY>   
+</HTML>      
